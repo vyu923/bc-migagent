@@ -4,11 +4,11 @@ authors:
   - family-names: Hu
     given-names: Weiyu
     affiliation: "School of Economics and Management, Beihang University, Beijing, China"
-title: "BC-MigAgent: process-aware, business-continuity-constrained remediation scheduling for cloud-native microservices"
-version: 1.0.0
+title: "BC-MigAgent: A Business-Continuity-Constrained Decision Framework for Autonomous Remediation of Cloud-Native Microservices"
+version: 1.0.1
 date-released: 2026-12-27
 license: MIT
 type: software
-doi: 10.5281/zenodo.25690071
+doi: 10.5281/zenodo.25690070
 repository-code: "https://github.com/vyu923/bc-migagent"
 url: "https://github.com/vyu923/bc-migagent"

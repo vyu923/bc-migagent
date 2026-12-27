@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25690070.svg)](https://doi.org/10.5281/zenodo.25690070)
 [![GitHub](https://img.shields.io/badge/source-GitHub-181717.svg)](https://github.com/vyu923/bc-migagent)
 
-Archived snapshots: v1.0.0 at [10.5281/zenodo.25690071](https://doi.org/10.5281/zenodo.25690071); the concept DOI always resolves to the latest version.
+Archived snapshots: v1.0.0 at [10.5281/zenodo.25690071](https://doi.org/10.5281/zenodo.25690071); v1.0.1 at [10.5281/zenodo.25690070](https://doi.org/10.5281/zenodo.25690070) (concept DOI, always resolves to the latest version).
 
 Reference implementation and result set for the paper *BC-MigAgent: A
 Business-Continuity-Constrained Decision Framework for Autonomous Remediation
@@ -97,6 +97,6 @@ Once the Zenodo record exists, cite the version DOI recorded there.
              remediation scheduling for cloud-native microservices},
   year    = {2026},
   version = {1.0.0},
-  doi     = {10.5281/zenodo.25690071}
+  doi     = {10.5281/zenodo.25690070}
 }
 ```
