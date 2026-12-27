@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying results, please cite them as below."
+authors:
+  - family-names: Hu
+    given-names: Weiyu
+    affiliation: "School of Economics and Management, Beihang University, Beijing, China"
+title: "BC-MigAgent: process-aware, business-continuity-constrained remediation scheduling for cloud-native microservices"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+type: software
