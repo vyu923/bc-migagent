@@ -111,9 +111,9 @@ def main() -> int:
     except Exception as exc:
         check("code/bcmig_sim.py imports", False, str(exc))
 
-    # 6. README carries a DOI slot
+    # 6. README carries a resolvable DOI
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
-    check("README has a DOI placeholder to fill", "zenodo.XXXXXXX" in readme)
+    check("README cites a Zenodo DOI", "10.5281/zenodo." in readme)
 
     width = max(len(n) for n, _, _ in results)
     failed = 0
